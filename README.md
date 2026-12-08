@@ -1,4 +1,3 @@
-markdown
 # E-commerce Order Management & WMS Fulfillment System Design
 
 **Author:** Azalina Kaleda — Systems & Technical Business Analyst  
