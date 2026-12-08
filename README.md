@@ -11,8 +11,8 @@ This repository contains system analysis artifacts for an end-to-end e-commerce 
 ## 📂 Repository Artifacts
 1. **Business Process Model (BPMN 2.0):** [`bpmn-checkout-flow.png`](./bpmn-checkout-flow.png) — Cross-functional workflow between Customer, OMS/Payment Gateway, and WMS.
 2. **REST API Specification (OpenAPI 3.0.3):** [`ecommerce-oms-api.yaml`](./ecommerce-oms-api.yaml) — Swagger contract for order creation (`POST /orders`) and payment webhook handling (`POST /webhooks/payment`)
-3.
-4. ![Swagger UI Preview](./swagger-ui-preview.png).
+
+   ![Swagger UI Preview](./swagger-ui-preview.png).
 5. **System Sequence Diagram (UML):** Embedded below.
 6. **Product Requirements Document (PRD & User Stories):** [PRD-order-checkout.md](./PRD-order-checkout.md) — Functional specs, order state machine, and edge cases.
 ---
