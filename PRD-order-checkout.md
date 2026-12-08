@@ -1,4 +1,3 @@
-markdown
 # PRD: E-commerce Checkout, Inventory Reservation & WMS Fulfillment Dispatch
 
 **Document Status:** Approved for Development  
