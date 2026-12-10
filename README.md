@@ -1,4 +1,4 @@
-# E-commerce Order Management System Design
+# E-commerce Order Management & WMS Fulfillment System Design
 
 <!--**Author:** Azalina K. — Systems & Technical Business Analyst  --> 
 **Domain:** E-commerce, Order Management (OMS), Payment Gateways, Warehouse Management (WMS)
